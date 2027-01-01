@@ -1,0 +1,4 @@
+Contact: mailto:hello@murat.codes
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, tr
+Canonical: https://murat.codes/.well-known/security.txt

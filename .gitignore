@@ -1,0 +1,38 @@
+# Dependencies & build output
+node_modules/
+/dist/
+/server/
+/lib/
+/lib-types/
+/tmp/
+build/
+out/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+
+# Cache
+.cache/
+.rollup.cache/
+tsconfig.tsbuildinfo
+
+# Nix & direnv
+.direnv/
+result
+result-*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS & editor
+.DS_Store
+.idea/
