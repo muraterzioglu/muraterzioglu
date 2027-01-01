@@ -1,0 +1,80 @@
+# Murat Terzioğlu (murat/codes)
+
+> Cloud & Platform Engineer @ Sufle · 9x AWS Certified · Based in Izmir, Turkey.
+> Building reliable, secure, and scalable cloud infrastructure on AWS, Cloudflare, and modern DevOps tooling.
+
+Canonical URL: https://murat.codes/
+
+## About
+
+Murat Terzioğlu is a Cloud & Platform Engineer passionate about building reliable, secure, and scalable solutions on Amazon Web Services (AWS). Holding 9 AWS certifications across Professional, Associate, and Foundational tracks, he focuses on DevOps, Infrastructure as Code, automation, and cloud security—simplifying complex operational challenges and helping engineering teams deliver faster and safer. He currently works at Sufle, an AWS Advanced Services Partner and MSP Provider.
+
+## Experience
+
+### Cloud & Platform Engineer — Sufle Teknoloji Araştırma Geliştirme Ltd.
+- **Period:** August 2025 – Present
+- **Location:** Turkey
+- **Company:** https://sufle.io (AWS Advanced Services Partner & MSP Provider specialising in Cloud, DevOps/DevSecOps, Custom Software Development, and Compliance Services)
+- **Highlights:**
+  - Earned nine AWS Certifications across architecture, DevOps, operations, development, data engineering, machine learning, and AI disciplines.
+  - Worked simultaneously across multiple customer engagements to architect and deliver cloud solutions tailored to business and compliance requirements.
+  - Executed multiple database migrations and deployed disaster-ready database infrastructure.
+  - Managed a small team of skilled engineers to deliver customer projects.
+
+### DevOps Engineer — Egaranti Teknoloji Tic. ve Aracılık A.Ş
+- **Period:** September 2022 – May 2025
+- **Location:** Turkey
+- **Highlights:**
+  - Configured AWS Amplify frontend deployments, achieving 99.99% application uptime for 20,000+ users.
+  - Built a Zero-Trust network using Cloudflare, reducing unauthorized access attempts by 90%.
+  - Containerized applications with Docker for streamlined version control and artifact management, cutting deployment failures by 15%.
+  - Led data migration to PostgreSQL, achieving a 4x improvement in query speed.
+  - Engineered a Blue/Green deployment framework enabling zero-downtime updates.
+  - Transitioned database infrastructure to a Turkey-based data center to meet local regulatory compliance for 20,000+ users.
+  - Managed ongoing infrastructure maintenance and monitoring.
+
+## AWS Certifications (9x)
+
+Verified badges: https://www.credly.com/users/muraterzioglu
+
+- **AWS Certified Solutions Architect – Professional** (Issued May 2026 · Expires May 2029)
+- **AWS Certified DevOps Engineer – Professional** (Issued Jul 2026 · Expires Jul 2029)
+- **AWS Certified Solutions Architect – Associate** (Issued May 2026 · Expires May 2029)
+- **AWS Certified CloudOps – Associate** (Issued May 2026 · Expires May 2029)
+- **AWS Certified Data Engineer – Associate** (Issued Jun 2026 · Expires Jun 2029)
+- **AWS Certified Machine Learning Engineer – Associate** (Issued Jun 2026 · Expires Jun 2029)
+- **AWS Certified Developer – Associate** (Issued Jun 2026 · Expires Jun 2029)
+- **AWS Certified AI Practitioner** (Issued Apr 2026 · Expires Apr 2029)
+- **AWS Certified Cloud Practitioner** (Issued Feb 2026 · Expires Feb 2029)
+
+## Technical Skills
+
+- **Cloud Systems:** Amazon Web Services (AWS), Google Cloud Platform (GCP), Cloudflare
+- **Platform Engineering:** GitHub Actions, GitLab CI, Infrastructure as Code (IaC), Site-to-Site VPN, Networking, Security & Zero-Trust Systems, Docker, Blue/Green Deployments
+- **Software Development:** TypeScript, Java, Domain-Driven Design (DDD), Git
+- **Databases & Systems:** PostgreSQL, MySQL, SQL Server, MongoDB, Linux, Virtualization, Functional & Object-Oriented Programming
+
+## Education
+
+- **Anadolu University OEF** — Information Management Systems (September 2023 – Present, Istanbul, Turkey)
+- **Izmir University of Economics** — Computer Programming, Associate Degree (September 2020 – September 2022, Izmir, Turkey) · IEUACM Technical Lead & Chairman of Board
+
+## Community & Organisations
+
+- **Istanbul Off-Road Club** — Member (December 2024 – Present, Istanbul, Turkey)
+- **Turkish Automobile Sports Federation** — B2 Supervisor (September 2020 – December 2026, Izmir, Turkey)
+- **GDG Izmir & GDG Cloud Izmir** — Organizer (September 2021 – May 2026, Izmir, Turkey)
+
+## Languages
+
+- **Turkish:** Native / Full Working Proficiency
+- **English:** Limited Working Proficiency
+
+## Links & Contact
+
+- [Website](https://murat.codes/): Personal landing page
+- [GitHub](https://github.com/muraterzioglu): Open-source work and repositories
+- [LinkedIn](https://linkedin.com/in/muraterzioglu): Professional profile
+- [X (Twitter)](https://x.com/muraterzioglu): Updates and posts
+- [Credly](https://www.credly.com/users/muraterzioglu): Verified AWS certification badges
+- [Email](mailto:hello@murat.codes): Direct contact
